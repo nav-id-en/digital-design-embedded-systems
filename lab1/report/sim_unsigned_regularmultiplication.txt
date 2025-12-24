@@ -1,0 +1,254 @@
+# Reading pref.tcl
+# //  ModelSim SE-64 2020.4 Oct 13 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading project multipilication
+# reading C:/modeltech64_2020.4/win64/../modelsim.ini
+# Loading project multiplication
+vlib my_lib
+# Compile of multiplier1.v was successful.
+# Compile of multiplier1__tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.multiplier1__tb
+# vsim -gui work.multiplier1__tb 
+# Start time: 22:36:13 on Feb 27,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.multiplier1__tb(fast)
+run -all
+# 24 (36) x 81 (129) = 1224 (4644) , OK
+# 09 (9) x 63 (99) = 037b (891) , OK
+# 0d (13) x 8d (141) = 0729 (1833) , OK
+# 65 (101) x 12 (18) = 071a (1818) , OK
+# 01 (1) x 0d (13) = 000d (13) , OK
+# 76 (118) x 3d (61) = 1c1e (7198) , OK
+# ed (237) x 8c (140) = 819c (33180) , OK
+# f9 (249) x c6 (198) = c096 (49302) , OK
+# c5 (197) x aa (170) = 82d2 (33490) , OK
+# e5 (229) x 77 (119) = 6a73 (27251) , OK
+# 12 (18) x 8f (143) = 0a0e (2574) , OK
+# f2 (242) x ce (206) = c2bc (49852) , OK
+# e8 (232) x c5 (197) = b288 (45704) , OK
+# 5c (92) x bd (189) = 43ec (17388) , OK
+# 2d (45) x 65 (101) = 11c1 (4545) , OK
+# 63 (99) x 0a (10) = 03de (990) , OK
+# 80 (128) x 20 (32) = 1000 (4096) , OK
+# aa (170) x 9d (157) = 6842 (26690) , OK
+# 96 (150) x 13 (19) = 0b22 (2850) , OK
+# 0d (13) x 53 (83) = 0437 (1079) , OK
+# 6b (107) x d5 (213) = 5907 (22791) , OK
+# 02 (2) x ae (174) = 015c (348) , OK
+# 1d (29) x cf (207) = 1773 (6003) , OK
+# 23 (35) x 0a (10) = 015e (350) , OK
+# ca (202) x 3c (60) = 2f58 (12120) , OK
+# f2 (242) x 8a (138) = 8274 (33396) , OK
+# 41 (65) x d8 (216) = 36d8 (14040) , OK
+# 78 (120) x 89 (137) = 4038 (16440) , OK
+# eb (235) x b6 (182) = a712 (42770) , OK
+# c6 (198) x ae (174) = 8694 (34452) , OK
+# bc (188) x 2a (42) = 1ed8 (7896) , OK
+# 0b (11) x 71 (113) = 04db (1243) , OK
+# 85 (133) x 4f (79) = 290b (10507) , OK
+# 3b (59) x 3a (58) = 0d5e (3422) , OK
+# 7e (126) x 15 (21) = 0a56 (2646) , OK
+# f1 (241) x d9 (217) = cc49 (52297) , OK
+# 62 (98) x 4c (76) = 1d18 (7448) , OK
+# 9f (159) x 8f (143) = 58d1 (22737) , OK
+# f8 (248) x b7 (183) = b148 (45384) , OK
+# 9f (159) x 5c (92) = 3924 (14628) , OK
+# 5b (91) x 89 (137) = 30b3 (12467) , OK
+# 49 (73) x d0 (208) = 3b50 (15184) , OK
+# d7 (215) x 51 (81) = 4407 (17415) , OK
+# 96 (150) x 0c (12) = 0708 (1800) , OK
+# c2 (194) x c8 (200) = 9790 (38800) , OK
+# 77 (119) x 3d (61) = 1c5b (7259) , OK
+# 12 (18) x 7e (126) = 08dc (2268) , OK
+# 6d (109) x 39 (57) = 1845 (6213) , OK
+# 1f (31) x d3 (211) = 198d (6541) , OK
+# 85 (133) x 78 (120) = 3e58 (15960) , OK
+# 5b (91) x 49 (73) = 19f3 (6643) , OK
+# 3f (63) x 2a (42) = 0a56 (2646) , OK
+# 58 (88) x 86 (134) = 2e10 (11792) , OK
+# 8e (142) x 9c (156) = 5688 (22152) , OK
+# fa (250) x 26 (38) = 251c (9500) , OK
+# 73 (115) x a3 (163) = 4939 (18745) , OK
+# 2f (47) x b3 (179) = 20dd (8413) , OK
+# 5f (95) x 44 (68) = 193c (6460) , OK
+# f7 (247) x cb (203) = c3dd (50141) , OK
+# e6 (230) x 5a (90) = 50dc (20700) , OK
+# 29 (41) x ed (237) = 25f5 (9717) , OK
+# da (218) x 65 (101) = 5602 (22018) , OK
+# b5 (181) x df (223) = 9dab (40363) , OK
+# 79 (121) x 44 (68) = 2024 (8228) , OK
+# d0 (208) x 2a (42) = 2220 (8736) , OK
+# ab (171) x 0e (14) = 095a (2394) , OK
+# dc (220) x 9a (154) = 8458 (33880) , OK
+# fd (253) x c3 (195) = c0b7 (49335) , OK
+# 56 (86) x 4e (78) = 1a34 (6708) , OK
+# 67 (103) x 0a (10) = 0406 (1030) , OK
+# b6 (182) x 38 (56) = 27d0 (10192) , OK
+# 79 (121) x b8 (184) = 56f8 (22264) , OK
+# 94 (148) x 93 (147) = 54fc (21756) , OK
+# 04 (4) x 59 (89) = 0164 (356) , OK
+# db (219) x 4d (77) = 41df (16863) , OK
+# d9 (217) x 6d (109) = 5c65 (23653) , OK
+# 76 (118) x ca (202) = 5d1c (23836) , OK
+# b6 (182) x 95 (149) = 69ee (27118) , OK
+# 46 (70) x 04 (4) = 0118 (280) , OK
+# f7 (247) x 69 (105) = 654f (25935) , OK
+# b4 (180) x 88 (136) = 5fa0 (24480) , OK
+# 28 (40) x 2d (45) = 0708 (1800) , OK
+# c7 (199) x 2e (46) = 23c2 (9154) , OK
+# 08 (8) x 1c (28) = 00e0 (224) , OK
+# fd (253) x 29 (41) = 2885 (10373) , OK
+# 1c (28) x 86 (134) = 0ea8 (3752) , OK
+# da (218) x 3d (61) = 33f2 (13298) , OK
+# 66 (102) x 70 (112) = 2ca0 (11424) , OK
+# 73 (115) x ba (186) = 538e (21390) , OK
+# 5e (94) x fa (250) = 5bcc (23500) , OK
+# d5 (213) x 1a (26) = 15a2 (5538) , OK
+# b9 (185) x 37 (55) = 27bf (10175) , OK
+# 96 (150) x c0 (192) = 7080 (28800) , OK
+# 26 (38) x b6 (182) = 1b04 (6916) , OK
+# 7d (125) x dc (220) = 6b6c (27500) , OK
+# 86 (134) x 78 (120) = 3ed0 (16080) , OK
+# 7e (126) x db (219) = 6bca (27594) , OK
+# cf (207) x 79 (121) = 61d7 (25047) , OK
+# fa (250) x 61 (97) = 5eba (24250) , OK
+# 17 (23) x a1 (161) = 0e77 (3703) , OK
+# ** Note: $stop    : C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab1/modelsim/work/multiplier1__tb.v(59)
+#    Time: 11030 ns  Iteration: 1  Instance: /multiplier1__tb
+# Break at C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab1/modelsim/work/multiplier1__tb.v line 59
+add wave -position insertpoint sim:/multiplier1__tb/uut/*
+run -all
+# Break key hit
+# Simulation stop requested.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.multiplier1__tb(fast)
+vsim -gui work.multiplier1__tb -voptargs=+acc
+# End time: 22:37:42 on Feb 27,2025, Elapsed time: 0:01:29
+# Errors: 0, Warnings: 1
+# vsim -gui work.multiplier1__tb -voptargs="+acc" 
+# Start time: 22:37:42 on Feb 27,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading work.multiplier1__tb(fast)
+# Loading work.multiplier1(fast)
+add wave -position insertpoint sim:/multiplier1__tb/uut/*
+run -all
+# 24 (36) x 81 (129) = 1224 (4644) , OK
+# 09 (9) x 63 (99) = 037b (891) , OK
+# 0d (13) x 8d (141) = 0729 (1833) , OK
+# 65 (101) x 12 (18) = 071a (1818) , OK
+# 01 (1) x 0d (13) = 000d (13) , OK
+# 76 (118) x 3d (61) = 1c1e (7198) , OK
+# ed (237) x 8c (140) = 819c (33180) , OK
+# f9 (249) x c6 (198) = c096 (49302) , OK
+# c5 (197) x aa (170) = 82d2 (33490) , OK
+# e5 (229) x 77 (119) = 6a73 (27251) , OK
+# 12 (18) x 8f (143) = 0a0e (2574) , OK
+# f2 (242) x ce (206) = c2bc (49852) , OK
+# e8 (232) x c5 (197) = b288 (45704) , OK
+# 5c (92) x bd (189) = 43ec (17388) , OK
+# 2d (45) x 65 (101) = 11c1 (4545) , OK
+# 63 (99) x 0a (10) = 03de (990) , OK
+# 80 (128) x 20 (32) = 1000 (4096) , OK
+# aa (170) x 9d (157) = 6842 (26690) , OK
+# 96 (150) x 13 (19) = 0b22 (2850) , OK
+# 0d (13) x 53 (83) = 0437 (1079) , OK
+# 6b (107) x d5 (213) = 5907 (22791) , OK
+# 02 (2) x ae (174) = 015c (348) , OK
+# 1d (29) x cf (207) = 1773 (6003) , OK
+# 23 (35) x 0a (10) = 015e (350) , OK
+# ca (202) x 3c (60) = 2f58 (12120) , OK
+# f2 (242) x 8a (138) = 8274 (33396) , OK
+# 41 (65) x d8 (216) = 36d8 (14040) , OK
+# 78 (120) x 89 (137) = 4038 (16440) , OK
+# eb (235) x b6 (182) = a712 (42770) , OK
+# c6 (198) x ae (174) = 8694 (34452) , OK
+# bc (188) x 2a (42) = 1ed8 (7896) , OK
+# 0b (11) x 71 (113) = 04db (1243) , OK
+# 85 (133) x 4f (79) = 290b (10507) , OK
+# 3b (59) x 3a (58) = 0d5e (3422) , OK
+# 7e (126) x 15 (21) = 0a56 (2646) , OK
+# f1 (241) x d9 (217) = cc49 (52297) , OK
+# 62 (98) x 4c (76) = 1d18 (7448) , OK
+# 9f (159) x 8f (143) = 58d1 (22737) , OK
+# f8 (248) x b7 (183) = b148 (45384) , OK
+# 9f (159) x 5c (92) = 3924 (14628) , OK
+# 5b (91) x 89 (137) = 30b3 (12467) , OK
+# 49 (73) x d0 (208) = 3b50 (15184) , OK
+# d7 (215) x 51 (81) = 4407 (17415) , OK
+# 96 (150) x 0c (12) = 0708 (1800) , OK
+# c2 (194) x c8 (200) = 9790 (38800) , OK
+# 77 (119) x 3d (61) = 1c5b (7259) , OK
+# 12 (18) x 7e (126) = 08dc (2268) , OK
+# 6d (109) x 39 (57) = 1845 (6213) , OK
+# 1f (31) x d3 (211) = 198d (6541) , OK
+# 85 (133) x 78 (120) = 3e58 (15960) , OK
+# 5b (91) x 49 (73) = 19f3 (6643) , OK
+# 3f (63) x 2a (42) = 0a56 (2646) , OK
+# 58 (88) x 86 (134) = 2e10 (11792) , OK
+# 8e (142) x 9c (156) = 5688 (22152) , OK
+# fa (250) x 26 (38) = 251c (9500) , OK
+# 73 (115) x a3 (163) = 4939 (18745) , OK
+# 2f (47) x b3 (179) = 20dd (8413) , OK
+# 5f (95) x 44 (68) = 193c (6460) , OK
+# f7 (247) x cb (203) = c3dd (50141) , OK
+# e6 (230) x 5a (90) = 50dc (20700) , OK
+# 29 (41) x ed (237) = 25f5 (9717) , OK
+# da (218) x 65 (101) = 5602 (22018) , OK
+# b5 (181) x df (223) = 9dab (40363) , OK
+# 79 (121) x 44 (68) = 2024 (8228) , OK
+# d0 (208) x 2a (42) = 2220 (8736) , OK
+# ab (171) x 0e (14) = 095a (2394) , OK
+# dc (220) x 9a (154) = 8458 (33880) , OK
+# fd (253) x c3 (195) = c0b7 (49335) , OK
+# 56 (86) x 4e (78) = 1a34 (6708) , OK
+# 67 (103) x 0a (10) = 0406 (1030) , OK
+# b6 (182) x 38 (56) = 27d0 (10192) , OK
+# 79 (121) x b8 (184) = 56f8 (22264) , OK
+# 94 (148) x 93 (147) = 54fc (21756) , OK
+# 04 (4) x 59 (89) = 0164 (356) , OK
+# db (219) x 4d (77) = 41df (16863) , OK
+# d9 (217) x 6d (109) = 5c65 (23653) , OK
+# 76 (118) x ca (202) = 5d1c (23836) , OK
+# b6 (182) x 95 (149) = 69ee (27118) , OK
+# 46 (70) x 04 (4) = 0118 (280) , OK
+# f7 (247) x 69 (105) = 654f (25935) , OK
+# b4 (180) x 88 (136) = 5fa0 (24480) , OK
+# 28 (40) x 2d (45) = 0708 (1800) , OK
+# c7 (199) x 2e (46) = 23c2 (9154) , OK
+# 08 (8) x 1c (28) = 00e0 (224) , OK
+# fd (253) x 29 (41) = 2885 (10373) , OK
+# 1c (28) x 86 (134) = 0ea8 (3752) , OK
+# da (218) x 3d (61) = 33f2 (13298) , OK
+# 66 (102) x 70 (112) = 2ca0 (11424) , OK
+# 73 (115) x ba (186) = 538e (21390) , OK
+# 5e (94) x fa (250) = 5bcc (23500) , OK
+# d5 (213) x 1a (26) = 15a2 (5538) , OK
+# b9 (185) x 37 (55) = 27bf (10175) , OK
+# 96 (150) x c0 (192) = 7080 (28800) , OK
+# 26 (38) x b6 (182) = 1b04 (6916) , OK
+# 7d (125) x dc (220) = 6b6c (27500) , OK
+# 86 (134) x 78 (120) = 3ed0 (16080) , OK
+# 7e (126) x db (219) = 6bca (27594) , OK
+# cf (207) x 79 (121) = 61d7 (25047) , OK
+# fa (250) x 61 (97) = 5eba (24250) , OK
+# 17 (23) x a1 (161) = 0e77 (3703) , OK
+# ** Note: $stop    : C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab1/modelsim/work/multiplier1__tb.v(59)
+#    Time: 11030 ns  Iteration: 1  Instance: /multiplier1__tb
+# Break in Module multiplier1__tb at C:/Users/USER/OneDrive/Desktop/courses-term4/architec/lab1/modelsim/work/multiplier1__tb.v line 59
+# image file format "bmp" is unknown
+
+

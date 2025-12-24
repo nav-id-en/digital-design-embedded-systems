@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Thu Apr 10 02:08:40 2025
+# Process ID: 11440
+# Current directory: C:/Users/Admin/Desktop/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent21888 C:\Users\Admin\Desktop\project_1\project_1.xpr
+# Log file: C:/Users/Admin/Desktop/project_1/vivado.log
+# Journal file: C:/Users/Admin/Desktop/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Admin/Desktop/project_1/project_1.xpr
+update_compile_order -fileset sources_1
+update_module_reference my_des_fp_adder_0_0
+update_module_reference my_des_fp_adder_0_0
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
+file copy -force C:/Users/Admin/Desktop/project_1/project_1.runs/impl_1/my_des_wrapper.sysdef C:/Users/Admin/Desktop/project_1/project_1.sdk/my_des_wrapper.hdf
+
+launch_sdk -workspace C:/Users/Admin/Desktop/project_1/project_1.sdk -hwspec C:/Users/Admin/Desktop/project_1/project_1.sdk/my_des_wrapper.hdf

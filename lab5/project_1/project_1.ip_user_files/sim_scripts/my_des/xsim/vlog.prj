@@ -1,0 +1,10 @@
+verilog xil_defaultlib --include "../../../../project_1.srcs/sources_1/bd/my_des/ipshared/ec67/hdl" --include "../../../../project_1.srcs/sources_1/bd/my_des/ipshared/02c8/hdl/verilog" --include "../../../../project_1.srcs/sources_1/bd/my_des/ipshared/1313/hdl" \
+"../../../bd/my_des/ip/my_des_fp_adder_0_0/sim/my_des_fp_adder_0_0.v" \
+"../../../bd/my_des/ip/my_des_processing_system7_0_0/sim/my_des_processing_system7_0_0.v" \
+"../../../bd/my_des/ip/my_des_xbar_0/sim/my_des_xbar_0.v" \
+"../../../bd/my_des/ip/my_des_auto_pc_0/sim/my_des_auto_pc_0.v" \
+"../../../bd/my_des/sim/my_des.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

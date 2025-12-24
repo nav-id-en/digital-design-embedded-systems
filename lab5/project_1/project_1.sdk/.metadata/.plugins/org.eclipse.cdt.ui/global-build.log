@@ -1,0 +1,2196 @@
+21:26:48 **** Build of project my_app_bsp ****
+make -k all 
+"Running Make include in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_4/src"
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_4/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_5/src"
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/dmaps_v2_3/src"
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/gpio_v4_3/src"
+make -C ps7_cortexa9_0/libsrc/gpio_v4_3/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/scugic_v3_8/src"
+make -C ps7_cortexa9_0/libsrc/scugic_v3_8/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/standalone_v6_5/src"
+make -C ps7_cortexa9_0/libsrc/standalone_v6_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/uartps_v3_5/src"
+make -C ps7_cortexa9_0/libsrc/uartps_v3_5/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make include in ps7_cortexa9_0/libsrc/xadcps_v2_2/src"
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_2/src -s include  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Running Make libs in ps7_cortexa9_0/libsrc/coresightps_dcc_v1_4/src"
+make -C ps7_cortexa9_0/libsrc/coresightps_dcc_v1_4/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling coresightps_dcc"
+arm-none-eabi-ar: creating ../../../lib/libxil.a
+"Running Make libs in ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_5/src"
+make -C ps7_cortexa9_0/libsrc/cpu_cortexa9_v2_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling cpu_cortexa9"
+"Running Make libs in ps7_cortexa9_0/libsrc/ddrps_v1_0/src"
+make -C ps7_cortexa9_0/libsrc/ddrps_v1_0/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling ddrps"
+"Running Make libs in ps7_cortexa9_0/libsrc/devcfg_v3_5/src"
+make -C ps7_cortexa9_0/libsrc/devcfg_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling devcfg"
+"Running Make libs in ps7_cortexa9_0/libsrc/dmaps_v2_3/src"
+make -C ps7_cortexa9_0/libsrc/dmaps_v2_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling dmaps"
+"Running Make libs in ps7_cortexa9_0/libsrc/gpio_v4_3/src"
+make -C ps7_cortexa9_0/libsrc/gpio_v4_3/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling gpio"
+"Running Make libs in ps7_cortexa9_0/libsrc/scugic_v3_8/src"
+make -C ps7_cortexa9_0/libsrc/scugic_v3_8/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling scugic"
+"Running Make libs in ps7_cortexa9_0/libsrc/scutimer_v2_1/src"
+make -C ps7_cortexa9_0/libsrc/scutimer_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling scutimer"
+"Running Make libs in ps7_cortexa9_0/libsrc/scuwdt_v2_1/src"
+make -C ps7_cortexa9_0/libsrc/scuwdt_v2_1/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling scuwdt"
+"Running Make libs in ps7_cortexa9_0/libsrc/standalone_v6_5/src"
+make -C ps7_cortexa9_0/libsrc/standalone_v6_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling standalone"
+"Running Make libs in ps7_cortexa9_0/libsrc/uartps_v3_5/src"
+make -C ps7_cortexa9_0/libsrc/uartps_v3_5/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling uartps"
+"Running Make libs in ps7_cortexa9_0/libsrc/xadcps_v2_2/src"
+make -C ps7_cortexa9_0/libsrc/xadcps_v2_2/src -s libs  "SHELL=CMD" "COMPILER=arm-none-eabi-gcc" "ARCHIVER=arm-none-eabi-ar" "COMPILER_FLAGS=  -O2 -c" "EXTRA_COMPILER_FLAGS=-mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -nostartfiles -Wall -Wextra"
+"Compiling xadcps"
+'Finished building libraries'
+21:27:42 **** Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  19380	   1148	  22568	  43096	   a858	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:35:11 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:37:5: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+ a = rand();
+     ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  75112	   2620	  23344	 101076	  18ad4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:36:43 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+21:40:10 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+21:42:43 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:64:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:42:48 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+21:43:14 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:64:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:43:17 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+21:43:59 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:64:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:44:28 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:64:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:51:31 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:65:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:54:16 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:65:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:57:51 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:58:17 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+21:59:05 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:00:19 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:00:28 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:00:50 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:01:20 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:01:27 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:01:36 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:01:53 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:02:21 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:67:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:02:26 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:02:47 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:03:03 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:04:14 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:08:24 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:64:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:08:35 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:63:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:08:53 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:58:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:09:26 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:65:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:09:40 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:15:29 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:15:36 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:16:06 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:17:43 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:17:52 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:21:52 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:22:04 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:23:25 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:57:25: warning: variable 'expS' set but not used [-Wunused-but-set-variable]
+         int expA, expB, expS;
+                         ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73492	   2616	  23344	  99452	  1847c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:23:28 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:24:11 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:57:25: warning: variable 'expS' set but not used [-Wunused-but-set-variable]
+         int expA, expB, expS;
+                         ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73492	   2616	  23344	  99452	  1847c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:25:00 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:57:25: warning: variable 'expS' set but not used [-Wunused-but-set-variable]
+         int expA, expB, expS;
+                         ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73492	   2616	  23344	  99452	  1847c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:25:46 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:57:25: warning: variable 'expS' set but not used [-Wunused-but-set-variable]
+         int expA, expB, expS;
+                         ^~~~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73684	   2616	  23344	  99644	  1853c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:25:49 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:25:52 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:26:21 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:27:09 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73620	   2616	  23344	  99580	  184fc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:27:17 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:27:56 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73620	   2616	  23344	  99580	  184fc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:28:00 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:28:41 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73620	   2616	  23344	  99580	  184fc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:28:45 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:31:10 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:66:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:57:25: warning: variable 'expS' set but not used [-Wunused-but-set-variable]
+         int expA, expB, expS;
+                         ^~~~
+../src/helloworld.c:55:26: warning: variable 'bp' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: variable 'ap' set but not used [-Wunused-but-set-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73492	   2616	  23344	  99452	  1847c	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:33:33 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:67:17: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+             a = rand();
+                 ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:34:02 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:34:34 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:67:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:34:37 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:37:30 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:68:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:38:02 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:70:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:38:31 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:39:42 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:39:59 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:40:04 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:40:12 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:40:47 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:41:59 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:44:41 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:44:44 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:45:29 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:45:39 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:48:51 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:49:16 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:50:07 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73556	   2616	  23344	  99516	  184bc	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:50:23 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:54:14 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73604	   2616	  23344	  99564	  184ec	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:54:26 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:54:35 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:55:23 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+22:55:27 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+22:57:13 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+23:11:23 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:62:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:48:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:48:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+23:24:37 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+23:25:36 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+23:26:37 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+23:29:46 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+23:30:11 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+23:48:36 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+00:07:38 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+00:07:45 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+00:08:07 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+00:40:54 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+00:45:56 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+01:03:36 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+12:53:05 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+12:53:22 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73548	   2616	  23344	  99508	  184b4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+12:53:30 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.
+12:54:39 **** Auto Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -I../../my_app_bsp/ps7_cortexa9_0/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+../src/helloworld.c: In function 'main':
+../src/helloworld.c:69:9: warning: implicit declaration of function 'rand' [-Wimplicit-function-declaration]
+     a = rand();
+         ^~~~
+../src/helloworld.c:55:26: warning: unused variable 'bp' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                          ^~
+../src/helloworld.c:55:22: warning: unused variable 'ap' [-Wunused-variable]
+         int a, b, s, ap, bp;
+                      ^~
+'Finished building: ../src/helloworld.c'
+' '
+'Building target: my_app.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../my_app_bsp/ps7_cortexa9_0/lib -o "my_app.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: my_app.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size my_app.elf  |tee "my_app.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+  73612	   2616	  23344	  99572	  184f4	my_app.elf
+'Finished building: my_app.elf.size'
+' '
+13:13:53 **** Incremental Build of configuration Debug for project my_app ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for `main-build'.

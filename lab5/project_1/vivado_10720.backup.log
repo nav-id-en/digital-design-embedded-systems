@@ -1,0 +1,43 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Thu Apr 10 00:26:10 2025
+# Process ID: 10720
+# Current directory: C:/Users/Admin/Desktop/project_1
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14364 C:\Users\Admin\Desktop\project_1\project_1.xpr
+# Log file: C:/Users/Admin/Desktop/project_1/vivado.log
+# Journal file: C:/Users/Admin/Desktop/project_1\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Admin/Desktop/project_1/project_1.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/Admin/Desktop/temp/vivado/project_1' since last save.
+WARNING: [Project 1-312] File not found as 'C:/Users/Admin/fp_adder.v'; using path 'C:/Users/Admin/Desktop/temp/fp_adder.v' instead.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-312] File not found as 'C:/Users/Admin/fp_adder.v'; using path 'C:/Users/Admin/Desktop/temp/fp_adder.v' instead.
+WARNING: [Project 1-312] File not found as 'C:/Users/Admin/fp_adder.v'; using path 'C:/Users/Admin/Desktop/temp/fp_adder.v' instead.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2017.4/data/ip'.
+open_project: Time (s): cpu = 00:00:29 ; elapsed = 00:00:16 . Memory (MB): peak = 895.430 ; gain = 189.945
+update_compile_order -fileset sources_1
+update_module_reference my_des_fp_adder_0_0
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+Adding cell -- xilinx.com:module_ref:fp_adder:1.0 - fp_adder_0
+Adding cell -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Adding cell -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding cell -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_1
+Adding cell -- xilinx.com:ip:proc_sys_reset:5.0 - rst_ps7_0_50M
+Adding cell -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding cell -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Successfully read diagram <my_des> from BD file <C:/Users/Admin/Desktop/project_1/project_1.srcs/sources_1/bd/my_des/my_des.bd>
+Upgrading 'C:/Users/Admin/Desktop/project_1/project_1.srcs/sources_1/bd/my_des/my_des.bd'
+INFO: [IP_Flow 19-1972] Upgraded my_des_fp_adder_0_0 from fp_adder_v1_0 1.0 to fp_adder_v1_0 1.0
+Wrote  : <C:/Users/Admin/Desktop/project_1/project_1.srcs/sources_1/bd/my_des/my_des.bd> 
+Wrote  : <C:/Users/Admin/Desktop/project_1/project_1.srcs/sources_1/bd/my_des/ui/bd_ffa0fa1f.ui> 
+upgrade_ip: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1001.184 ; gain = 81.023
+update_module_reference: Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 1001.184 ; gain = 81.023
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Apr 10 00:28:52 2025...
